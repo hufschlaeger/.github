@@ -1,2 +1,1 @@
-# .github
-Organisation info
+Hufschläger Organisation ;)
